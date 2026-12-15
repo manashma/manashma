@@ -15,7 +15,6 @@
 
 - 🛠️ **Builder & Developer:** Creator of **[coinbelieve.com](https://coinbelieve.com)** and focused on lightweight, self-hosted, zero-dependency web tools and browser extensions.
 - 🛡️ **Security & Infrastructure:** Cybersecurity researcher, bug bounty hunter, and server administrator exploring web vulnerability scanning, session hardening, and post-quantum cryptography.
-- 📊 **Crypto Research:** Market analyst and on-chain researcher (**13K+ followers on Binance Square**) tracking whale flows, derivatives positioning, and macro market structure.
 - 🤖 **Local AI:** Experimenting with quantized open-source LLMs, Ollama CLI workflows, and offline computer vision models on modest hardware.
 
 ---
